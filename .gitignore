@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+logs/
+config/*
+plugins/*
+data/entrada.csv
+data/task2.csv
+data/task3.csv
+data/task4.csv
+data/media_avaliacao.csv
+data/total_artista.csv
+!config/.gitkeep
+!plugins/.gitkeep
+.DS_Store
+.env
